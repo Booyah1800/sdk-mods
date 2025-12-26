@@ -1,0 +1,1 @@
+Hey there! This is a repository specifically related to my Borderlands mods, and personal projects involved in modding it. I messed with BLCMM mods a while ago, but never got into Python, and now that I'm learning C#, I'm doing other things to practice with coding.
